@@ -1,0 +1,3 @@
+Old Calendar Day is a tiny invented holiday observed on January 1. The tradition involves flipping your 2026 calendar back to January 1, looking it over, and whispering "we made it" as a gentle acknowledgment of surviving the year.
+
+This project includes a simple script, main.py, that generates an entry.txt file with the holiday message in the /output directory. Run `python main.py` to create the entry.
